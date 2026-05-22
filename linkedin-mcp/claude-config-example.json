@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "linkedin": {
+      "command": "python3",
+      "args": ["/CHEMIN/VERS/linkedin-mcp/server.py"],
+      "env": {
+        "LINKEDIN_EMAIL": "ton-email@example.com",
+        "LINKEDIN_PASSWORD": "ton-mot-de-passe"
+      }
+    }
+  }
+}

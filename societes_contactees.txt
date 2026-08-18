@@ -18,9 +18,9 @@
 12. AITEC Antilles - courrier@aitec-antilles.com - Antilles/Guyane (filiale MDSI)
 13. ARUO Services - contact@aruogroup.com - Sénégal (Dakar)
 14. Jainli Consulting - contact@jainliconsulting.com - Cameroun (Douala)
+15. Aegis Consult - contact@aegis-consult.lu - Luxembourg
 
 ## EN COURS DE RECHERCHE D'EMAIL
-- Aegis Consult - aegis-consult.lu - Luxembourg
 - Dynamips - dynamips.com - France (Nantes/Rennes/Angers)
 - TAD-IT & Services - tadit-services.com - Cameroun (Yaoundé)
 - IT Services Sarl - its-nh.com - Cameroun (Yaoundé)
